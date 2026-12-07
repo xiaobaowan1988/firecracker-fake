@@ -1,0 +1,10 @@
+[package]
+name = "microvmm"
+version = "0.1.0"
+edition = "2021"
+description = "Firecracker-like MicroVMM; stage 1 targets macOS Apple Silicon (Hypervisor.framework)"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
